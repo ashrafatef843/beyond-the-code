@@ -12,6 +12,7 @@ Software development is more than writing code. It's about learning, sharing per
   - 🛠️ [Draft 2: Crash-to-Fix Workflow & Talk Proposal](articles/crash-to-fix-workflow-draft2.md)
   - 🎯 [Eight Interview Rules That Can Help You Stand Out and Land the Role](articles/eight-interview-rules-to-stand-out.md)
 - **Interview Preparation** — Screening questions, quizzes, and technical evaluation materials.
+  - 🗺️ [Full-Loop Engineering Interview Preparation Roadmap & TODO Checklist](interview-preparation/full-loop-interview-prep-roadmap.md)
   - 🧠 [Kotlin & Android Concurrency Quiz](interview-preparation/screening/kotlin-android-concurrency-quiz.md)
   - 🔍 [Technical Code Review Challenge: QuoteViewModel Refactoring](interview-preparation/screening/quote-viewmodel-code-review-challenge.md)
   - ⚡ [Kotlin Coroutines: Execution Behaviour, Dispatchers, Cancellation, Exception Handling & Interview Questions](interview-preparation/kotlin-coroutines-interview-guide.md)
